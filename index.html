@@ -7,12 +7,12 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <style>
         h1.heading-7 {
-            font-size: 2.2em !important; /* 确保h1比h4大 */
+            font-size: 2.2em !important; 
             margin: 0.5em 0 !important;
         }
         
         h4.fancy-heading {
-            font-size: 1.4em; /* 保持原有设计 */
+            font-size: 1.4em; 
         }
 
  .paragraph-2 {
@@ -171,7 +171,7 @@
 
     <style>
 
-            /* 区块背景样式 */
+        
         .sectionwhite {
             background-color: #ffffff;
             padding: 50px 0;
@@ -1404,7 +1404,7 @@
             }
         }
 
-/* 新增: 提示文本样式 - 不改变布局 */
+
 .prompt-text {
     position: absolute;
     bottom: 0;
@@ -1427,14 +1427,13 @@
     display: none; /* 初始隐藏 */
 }
 
-/* 特殊单词的样式 */
 .highlight-red {
-    color: #ff6b6b; /* 红色高亮 */
+    color: #ff6b6b; 
     font-weight: bold;
 }
 
 .highlight-blue {
-    color: #4ecdc4; /* 蓝色高亮 */
+    color: #4ecdc4; 
 }
 
 .highlight-green { 
@@ -1443,7 +1442,7 @@
 }
 
 
-/* 确保在移动设备上不显示提示文本 */
+
 @media (max-width: 768px) {
     .prompt-text {
         display: none !important;
@@ -2566,20 +2565,20 @@
 
 <script>
     document.addEventListener('DOMContentLoaded', function() {
-        // 获取所有视频元素
+     
         const videos = document.querySelectorAll('.output-video');
 
-        // 为每个视频添加鼠标事件
+     
         videos.forEach(video => {
-            // 创建提示文本元素
+ 
             const promptText = document.createElement('p');
             promptText.className = 'prompt-text';
-            promptText.innerHTML = video.getAttribute('data-prompt'); // 使用innerHTML而不是textContent
+            promptText.innerHTML = video.getAttribute('data-prompt'); 
 
-            // 将提示文本添加到视频后面
+   
             video.parentNode.insertBefore(promptText, video.nextSibling);
 
-            // 添加鼠标悬停事件
+ 
             video.addEventListener('mouseenter', function() {
                 promptText.style.display = 'block';
                 setTimeout(() => {
@@ -2588,7 +2587,7 @@
                 }, 10);
             });
 
-            // 添加鼠标离开事件
+   
             video.addEventListener('mouseleave', function() {
                 promptText.style.opacity = '0';
                 promptText.style.transform = 'translateY(100%)';
